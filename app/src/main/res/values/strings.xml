@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Score Tracker</string>
+    <string name="txtScore">Điểm: 0</string>
+    <string name="btnAddScore">+1 Điểm</string>
+</resources>
